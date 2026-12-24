@@ -29,6 +29,10 @@ npm start
 
 The server will run on http://localhost:3000
 
+## On Vercel
+
+In the project's Settings → Environment Variables, add `EMAIL_USER`, `EMAIL_PASS` and `RECEIVER_EMAIL`, then redeploy. Add `MONGODB_URI` too if you want messages saved to the database.
+
 ## Notes
 
 - The contact form will work even without MongoDB running
